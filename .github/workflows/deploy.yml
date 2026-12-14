@@ -1,6 +1,7 @@
 name: Deploy para Hostinger
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -40,6 +41,7 @@ jobs:
           # A conta FTP já abre na raiz pública deste domínio.
           server-dir: ./
           state-name: .silvas-e-silvas-ftp-state.json
+          timeout: 60000
           # Não executar a limpeza completa do diretório de destino.
           dangerous-clean-slate: false
 
