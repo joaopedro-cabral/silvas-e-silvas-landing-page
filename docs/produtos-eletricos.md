@@ -28,5 +28,8 @@ Imagens da fabricante, armazenadas localmente em `public/img/eletrica`:
 - `sil-cabos-flexiveis.jpg`: https://www.sil.com.br/media/108764/Thumb_cabos_flexiveis_750.jpg
 - `sil-rolo.jpg`: https://www.sil.com.br/media/75821/embalagem-cabo_flexil-750v_rolo.jpg
 - `sil-carreteis.jpg`: https://www.sil.com.br/media/75816/embalagem_carreteis_coloridos.jpg
+- `sil-cabos-rigidos.jpg`: https://www.sil.com.br/media/81679/cabos_rigidosV1.jpg
+- `sil-cordoes.jpg`: https://www.sil.com.br/media/28223/cordoes.jpg
+- `sil-cabos-rede.jpg`: https://www.sil.com.br/media/108985/thumbCabosdeRede.jpg
 
 O logo SIL já fazia parte do projeto. `disjuntores.svg` é uma ilustração própria, sem associação dos disjuntores à marca SIL. As imagens dos produtos são ilustrativas e o estoque é confirmado durante o atendimento.

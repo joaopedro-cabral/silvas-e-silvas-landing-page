@@ -5,26 +5,35 @@
   color: #fff;
 }
 .electric-container { width: min(100% - 64px, 1216px); margin-inline: auto; }
-.electric-hero { padding: 150px 0 80px; }
-.electric-breadcrumb { display: flex; gap: 12px; align-items: center; margin-bottom: 42px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #c0cee1; }
+.electric-hero { padding: 133px 0 80px; }
+.electric-breadcrumb { display: flex; gap: 12px; align-items: center; margin-bottom: 24px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #c0cee1; }
 .electric-breadcrumb a:hover { color: var(--electric-lime); }
 .electric-hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 58px; align-items: center; }
 .electric-eyebrow { display: flex; gap: 8px; align-items: center; font-size: 10px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; }
-.electric-hero .electric-eyebrow { color: var(--electric-lime); margin-bottom: 22px; }
-.electric-hero h1 { font-size: clamp(42px, 4.7vw, 65px); font-weight: 900; line-height: 1.05; letter-spacing: -.055em; text-transform: uppercase; margin: 0 0 25px; }
-.electric-hero h1 .brush-highlight { padding-inline: 5px; }
-.electric-intro { color: #d1deed; font-size: 16px; line-height: 1.7; max-width: 450px; }
-.electric-hero-deadlines { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 23px; font-size: 11px; }
-.electric-hero-deadlines > span { display: inline-flex; gap: 6px; align-items: center; }
-.electric-hero-deadlines svg, .electric-hero-deadlines strong { color: var(--electric-lime); }
-.electric-hero-cutoff { color: #c0cee1; font-size: 9px; margin-top: 8px; }
-.electric-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 30px; }
+.electric-hero .electric-eyebrow { color: var(--electric-lime); margin-bottom: 17px; }
+.electric-hero h1 { font-size: clamp(42px, 4.7vw, 65px); font-weight: 900; line-height: 1.05; letter-spacing: -.055em; text-transform: uppercase; margin: 0 0 17px; }
+.electric-hero h1 .brush-highlight { padding-inline: 5px; color: var(--electric-ink); }
+.electric-hero h1 .brush-highlight::before { top: 8%; bottom: 0; }
+.electric-intro { color: #d1deed; font-size: 16px; line-height: 1.7; max-width: 550px; }
+.electric-hero-deadlines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 23px; }
+.electric-hero-deadlines > div { display: flex; gap: 10px; align-items: center; padding: 12px; background: #f6f6f5; color: var(--electric-ink); border: 2px solid var(--electric-ink); box-shadow: 4px 4px 0 var(--electric-lime); }
+.electric-hero-deadlines svg { flex-shrink: 0; color: var(--electric-blue); }
+.electric-hero-deadlines span, .electric-hero-deadlines strong { display: block; }
+.electric-hero-deadlines span { font-size: 10px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: #435c30; }
+.electric-hero-deadlines strong { font-size: clamp(16px, 1.9vw, 25px); line-height: 1.12; font-weight: 900; letter-spacing: -.045em; }
+.electric-hero-urgency { margin-top: 18px; padding: 10px 12px; display: flex; align-items: center; gap: 9px; border: 1px solid #87d44b66; background: #87d44b16; font-size: 12px; font-weight: 700; line-height: 1.5; }
+.electric-hero-urgency::before { content: ''; width: 8px; height: 8px; flex-shrink: 0; border-radius: 50%; background: var(--electric-lime); }
+.electric-hero-cutoff { color: #c0cee1; font-size: 10px; margin-top: 9px; }
+.electric-hero-actions { display: grid; grid-template-columns: minmax(0, 1.3fr) auto; gap: 14px; margin-top: 21px; }
 .electric-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 56px; padding: 17px 23px; background: var(--electric-lime); color: var(--electric-ink); border: 2px solid var(--electric-ink); box-shadow: 5px 5px 0 var(--electric-ink); font-size: 12px; font-weight: 900; letter-spacing: .015em; text-transform: uppercase; transition: transform .18s, box-shadow .18s, background .18s; }
 .electric-button:hover { background: #a3eb6c; transform: translate(2px, 2px); box-shadow: 3px 3px 0 var(--electric-ink); }
-.electric-text-link { display: inline-flex; align-items: center; gap: 8px; font-size: 10px; font-weight: 700; text-transform: uppercase; padding-block: 12px; border-bottom: 1px solid #ffffff50; }
-.electric-text-link:hover { color: var(--electric-lime); border-color: var(--electric-lime); }
-.electric-hero-note { display: flex; gap: 8px; align-items: center; margin-top: 23px; color: #c0cee1; font-size: 10px; }
-.electric-hero-note svg { color: var(--electric-lime); flex-shrink: 0; }
+.electric-hero-actions .electric-button { padding-inline: 14px; line-height: 1.25; font-size: 13px; }
+.electric-hero-actions svg { flex-shrink: 0; }
+.electric-button--outline { background: transparent; border-color: #fff; color: #fff; box-shadow: none; white-space: nowrap; }
+.electric-button--outline:hover { background: transparent; color: var(--electric-lime); border-color: var(--electric-lime); box-shadow: none; transform: none; }
+.electric-hero-notes { list-style: none; display: flex; flex-wrap: wrap; gap: 7px 14px; margin-top: 18px; color: #c0cee1; font-size: 11px; }
+.electric-hero-notes li { display: flex; align-items: center; gap: 5px; }
+.electric-hero-notes svg { color: var(--electric-lime); flex-shrink: 0; }
 .electric-showcase { position: relative; border: 3px solid var(--electric-ink); box-shadow: 12px 12px 0 var(--electric-lime); background: #f6f6f5; color: var(--electric-ink); transform: rotate(-1deg); }
 .electric-showcase-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; border-bottom: 1px solid #d9dcdc; }
 .electric-showcase-top > span { display: inline-flex; gap: 8px; align-items: center; font-size: 9px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
@@ -38,6 +47,27 @@
 .electric-showcase-bottom div > span { display: block; font-size: 10px; margin-top: 2px; color: #4b5260; }
 .electric-showcase-number { margin-left: auto; font-size: 36px; font-weight: 900; color: #d1d7d1; letter-spacing: -.07em; }
 .electric-showcase-tab { position: absolute; bottom: -20px; right: 15px; display: flex; align-items: center; gap: 7px; background: var(--electric-ink); color: var(--electric-lime); padding: 10px 15px; font-size: 8px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; transform: rotate(1deg); }
+.electric-highlights { background: var(--electric-ink); border-top: 5px solid var(--electric-lime); padding: 23px 0; }
+.electric-highlight-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; list-style: none; }
+.electric-highlight-list li { display: flex; align-items: flex-start; gap: 12px; }
+.electric-highlight-list svg { color: var(--electric-lime); flex-shrink: 0; }
+.electric-highlight-list strong, .electric-highlight-list span { display: block; }
+.electric-highlight-list strong { font-size: 14px; line-height: 1.25; font-weight: 900; }
+.electric-highlight-list span { margin-top: 3px; font-size: 12px; line-height: 1.5; color: #c6cace; }
+.electric-how { padding: 64px 0 68px; background: #f3f4ef; color: var(--electric-ink); }
+.electric-how .electric-section-heading { max-width: 760px; margin-bottom: 14px; }
+.electric-how .electric-eyebrow, .electric-how .electric-section-heading h2 span { color: #435c30; }
+.electric-how-intro { max-width: 640px; color: #51564e; font-size: 15px; line-height: 1.7; }
+.electric-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; list-style: none; margin: 29px 0 0; padding: 0; }
+.electric-steps li { background: #fff; border: 2px solid var(--electric-ink); padding: 23px; }
+.electric-step-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; color: var(--electric-blue); }
+.electric-step-number { width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid var(--electric-lime); font-size: 15px; font-weight: 900; }
+.electric-steps h3 { font-size: 22px; font-weight: 900; line-height: 1.2; letter-spacing: -.03em; margin-bottom: 8px; }
+.electric-steps p { font-size: 14px; line-height: 1.65; color: #51564e; }
+.electric-steps li:last-child { background: var(--electric-blue); color: #fff; box-shadow: 5px 5px 0 var(--electric-lime); }
+.electric-steps li:last-child p { color: #d1deed; }
+.electric-steps li:last-child .electric-step-top, .electric-steps li:last-child strong { color: var(--electric-lime); }
+.electric-steps li:last-child .electric-step-number { background: var(--electric-lime); color: var(--electric-ink); }
 .electric-service { background: var(--electric-ink); border-top: 5px solid var(--electric-lime); padding: 40px 0 23px; }
 .electric-service-grid { display: grid; grid-template-columns: 1fr 1fr; }
 .electric-service-option { display: flex; gap: 22px; align-items: flex-start; padding: 4px 40px 15px 0; }
@@ -50,13 +80,16 @@
 .electric-service-option div > p:not(.electric-eyebrow) { color: #c6cace; font-size: 12px; line-height: 1.6; }
 .electric-service-option a { display: inline-flex; align-items: center; gap: 20px; color: var(--electric-lime); font-size: 10px; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #87d44b60; margin-top: 18px; padding-bottom: 7px; }
 .electric-service-option a:hover { color: #fff; }
-.electric-service-terms { width: min(100% - 64px, 1216px); margin: 23px auto 0; border-top: 1px solid #ffffff19; padding-top: 17px; font-size: 9px; color: #b4b9bf; line-height: 1.6; }
+.electric-service-terms { margin-top: 16px; font-size: 10px; color: #b4b9bf; line-height: 1.6; }
 .electric-catalog { background: #f3f4ef; color: var(--electric-ink); padding: 77px 0 45px; border-bottom: 6px solid var(--electric-ink); }
 .electric-section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 35px; }
 .electric-catalog .electric-eyebrow { color: #476230; }
 .electric-section-heading h2 { font-size: clamp(32px, 3.4vw, 46px); font-weight: 900; line-height: 1.03; letter-spacing: -.055em; text-transform: uppercase; margin-top: 16px; }
 .electric-section-heading h2 span { color: #52614e; }
-.electric-section-heading > p { font-size: 12px; line-height: 1.8; max-width: 300px; color: #51564e; border-left: 3px solid var(--electric-lime); padding-left: 16px; }
+.electric-catalog-intro { font-size: 14px; line-height: 1.7; max-width: 520px; color: #51564e; margin-top: 14px; }
+.electric-catalog-brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; padding: 10px 14px; border: 2px solid var(--electric-ink); background: #fff; }
+.electric-catalog-brand img { object-fit: contain; }
+.electric-catalog-brand strong { font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; }
 .electric-product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px; }
 .electric-product-card { border: 2px solid #20251e; background: #fff; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
 .electric-product-card:hover { transform: translateY(-4px); box-shadow: 4px 4px 0 var(--electric-lime); }
@@ -67,41 +100,35 @@
 .electric-card-label { color: #435c30; font-size: 8px; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
 .electric-card-copy h3 { font-size: 20px; font-weight: 900; line-height: 1.1; letter-spacing: -.045em; text-transform: uppercase; margin: 10px 0 12px; }
 .electric-card-copy > p { font-size: 11px; line-height: 1.8; color: #565c53; margin-bottom: 24px; }
-.electric-card-copy a { margin-top: auto; padding-top: 14px; border-top: 2px solid var(--electric-lime); display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 9px; font-weight: 900; text-transform: uppercase; }
-.electric-card-copy a:hover { color: #426320; }
+.electric-card-copy a:not(.electric-button) { margin-top: auto; padding-top: 14px; border-top: 2px solid var(--electric-lime); display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 9px; font-weight: 900; text-transform: uppercase; }
+.electric-card-copy a:not(.electric-button):hover { color: #426320; }
+.electric-catalog-help { background: var(--electric-lime); }
+.electric-catalog-help .electric-card-copy > p { color: var(--electric-ink); }
+.electric-catalog-button { margin-top: auto; padding: 10px; gap: 6px; background: var(--electric-ink); color: #fff; font-size: 11px; }
+.electric-catalog-button:hover { background: var(--electric-blue); }
+.electric-catalog-button svg { width: 16px; flex-shrink: 0; }
 .electric-catalog-note { font-size: 9px; color: #626a5d; margin-top: 20px; line-height: 1.6; }
-.electric-order { padding: 80px 0 45px; background: #060d39aa; }
-.electric-order-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 85px; align-items: center; }
-.electric-order .electric-eyebrow { color: var(--electric-lime); }
-.electric-order h2 { font-size: clamp(36px, 3.8vw, 51px); font-weight: 900; text-transform: uppercase; letter-spacing: -.055em; line-height: 1.04; margin: 20px 0; }
+.electric-order { padding: 64px 0; background: #060d39aa; text-align: center; scroll-margin-top: 76px; }
+.electric-order h2 { font-size: clamp(34px, 3.8vw, 51px); font-weight: 900; text-transform: uppercase; letter-spacing: -.055em; line-height: 1.04; }
 .electric-order h2 span { color: var(--electric-lime); }
-.electric-order-intro { max-width: 390px; color: #c1cfe0; font-size: 13px; line-height: 1.9; margin-bottom: 26px; }
-.electric-steps { list-style: none; margin: 0; padding: 0; }
-.electric-steps li { display: flex; gap: 18px; align-items: flex-start; padding: 24px 0; border-top: 1px solid #ffffff30; }
-.electric-steps li:last-child { border-bottom: 1px solid #ffffff30; }
-.electric-step-number { display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; border: 1px solid var(--electric-lime); color: var(--electric-lime); font-size: 15px; font-weight: 900; }
-.electric-steps h3 { font-size: 16px; font-weight: 900; margin-bottom: 8px; letter-spacing: -.03em; }
-.electric-steps p { font-size: 12px; line-height: 1.8; color: #c1cfe0; }
-.electric-steps li > svg { flex-shrink: 0; color: var(--electric-lime); margin-top: 4px; }
-.electric-region { margin-top: 62px; padding-top: 28px; border-top: 1px solid #ffffff30; }
+.electric-order-intro { max-width: 460px; color: #c1cfe0; font-size: 14px; line-height: 1.7; margin: 16px auto 23px; }
+.electric-order-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.electric-order-actions svg { flex-shrink: 0; }
+.electric-region { margin-top: 21px; padding-top: 19px; border-top: 1px solid #ffffff30; }
 .electric-region-heading { display: flex; gap: 9px; align-items: center; color: var(--electric-lime); }
 .electric-region-heading h3 { font-size: 18px; font-weight: 900; letter-spacing: -.03em; color: #fff; }
-.electric-region > p:not(.electric-order-terms) { color: #c1cfe0; font-size: 11px; line-height: 1.7; margin-top: 9px; }
-.electric-neighborhoods { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; margin: 20px 0; padding: 0; }
+.electric-neighborhoods { display: flex; flex-wrap: wrap; gap: 9px; list-style: none; margin: 12px 0; padding: 0; }
 .electric-neighborhoods li { padding: 9px 13px; border: 1px solid #ffffff30; font-size: 10px; font-weight: 700; }
-.electric-pickup-stores { display: flex; flex-wrap: wrap; gap: 10px 23px; align-items: center; font-size: 10px; padding-top: 12px; }
+.electric-pickup-stores { display: flex; flex-wrap: wrap; gap: 10px 23px; align-items: center; font-size: 11px; }
 .electric-pickup-stores > span { color: #c1cfe0; }
 .electric-pickup-stores a { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; border-bottom: 1px solid #87d44b60; padding-bottom: 3px; color: var(--electric-lime); }
-.electric-order-terms { margin-top: 25px; color: #afc0d5; font-size: 9px; line-height: 1.9; max-width: 900px; }
 .electric-mobile-cta { display: none; }
 .electrical-page a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
 @media (max-width: 1100px) {
   .electric-hero-grid { gap: 36px; }
-  .electric-hero-actions { gap: 15px; }
   .electric-hero h1 { font-size: 49px; }
   .electric-showcase-image { height: 260px; }
   .electric-showcase-top { padding: 17px; }
-  .electric-order-grid { gap: 45px; }
   .electric-card-copy { padding-inline: 16px; }
   .electric-card-copy h3 { font-size: 18px; }
 }
@@ -113,10 +140,10 @@
   .electric-hero h1 { font-size: clamp(37px, 8.7vw, 54px); line-height: 1.07; letter-spacing: -.055em; }
   .electric-hero .electric-eyebrow { margin-bottom: 18px; font-size: 9px; }
   .electric-intro { font-size: 14px; line-height: 1.8; }
-  .electric-hero-actions { margin-top: 24px; flex-direction: column; align-items: stretch; gap: 9px; }
-  .electric-hero-actions .electric-text-link { align-self: center; }
+  .electric-hero-actions { gap: 10px; }
+  .electric-hero-actions .electric-button { font-size: 11px; }
   .electric-button { padding: 16px 18px; gap: 10px; font-size: 11px; }
-  .electric-hero-note { margin-top: 17px; font-size: 9px; }
+  .electric-hero-notes { font-size: 10px; }
   .electric-showcase { margin-right: 8px; box-shadow: 8px 8px 0 var(--electric-lime); }
   .electric-showcase-image { height: 215px; }
   .electric-showcase-top { padding: 16px; }
@@ -126,39 +153,42 @@
   .electric-showcase-bottom strong { font-size: 17px; }
   .electric-showcase-bottom div > span { font-size: 9px; }
   .electric-showcase-tab { font-size: 7px; right: 9px; }
+  .electric-highlight-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+  .electric-highlight-list li { gap: 8px; }
+  .electric-highlight-list svg { width: 20px; }
+  .electric-highlight-list strong { font-size: 12px; }
+  .electric-highlight-list span { font-size: 11px; }
+  .electric-how { padding: 40px 0 44px; }
+  .electric-how-intro { font-size: 14px; }
+  .electric-steps { grid-template-columns: 1fr; gap: 12px; margin-top: 20px; }
+  .electric-steps li { padding: 17px; }
+  .electric-steps h3 { font-size: 19px; }
+  .electric-step-number { width: 35px; height: 35px; font-size: 13px; }
   .electric-service { padding: 26px 0 20px; }
   .electric-service-grid { grid-template-columns: 1fr; }
   .electric-service-option { padding: 8px 0 25px; gap: 18px; }
   .electric-service-option + .electric-service-option { border-left: 0; border-top: 1px solid #ffffff29; padding: 27px 0 7px; }
   .electric-service h2 { font-size: 24px; }
   .electric-service h2 strong { font-size: 49px; }
-  .electric-service-terms { width: calc(100% - 40px); font-size: 9px; }
   .electric-catalog { padding: 48px 0 30px; }
   .electric-section-heading { display: block; margin-bottom: 28px; }
   .electric-section-heading .electric-eyebrow { font-size: 8px; letter-spacing: .11em; }
   .electric-section-heading h2 { font-size: 37px; margin-top: 16px; }
-  .electric-section-heading > p { margin-top: 20px; font-size: 11px; }
+  .electric-catalog-brand { width: fit-content; margin-top: 17px; }
   .electric-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .electric-card-image { height: 125px; padding: 24px 7px 4px; }
   .electric-card-image img { height: 90px; }
   .electric-card-copy { padding: 16px 12px 13px; }
   .electric-card-copy h3 { font-size: 17px; margin-bottom: 10px; }
   .electric-card-copy > p { font-size: 10px; line-height: 1.7; margin-bottom: 19px; }
-  .electric-card-copy a { font-size: 8px; gap: 4px; }
-  .electric-card-copy a svg { width: 15px; flex-shrink: 0; }
+  .electric-card-copy a:not(.electric-button) { font-size: 8px; gap: 4px; }
+  .electric-card-copy a:not(.electric-button) svg { width: 15px; flex-shrink: 0; }
+  .electric-catalog-button { font-size: 9px; padding-inline: 6px; }
   .electric-card-label { font-size: 7px; letter-spacing: .08em; }
   .electric-catalog-note { font-size: 8px; }
-  .electric-order { padding: 46px 0 33px; }
-  .electric-order-grid { grid-template-columns: 1fr; gap: 33px; }
-  .electric-order h2 { font-size: 40px; }
-  .electric-order-intro { font-size: 12px; }
-  .electric-order .electric-button { width: 100%; }
-  .electric-steps li { gap: 13px; padding-block: 21px; }
-  .electric-steps h3 { font-size: 15px; }
-  .electric-steps p { font-size: 11px; }
-  .electric-steps li > svg { width: 19px; }
-  .electric-step-number { width: 34px; height: 34px; font-size: 12px; }
-  .electric-region { margin-top: 35px; }
+  .electric-order { padding: 45px 0; }
+  .electric-order-actions { max-width: 360px; margin-inline: auto; }
+  .electric-order-actions .electric-button { width: 100%; }
   .electric-neighborhoods { gap: 7px; }
   .electric-neighborhoods li { font-size: 9px; padding: 8px 10px; }
   .electric-pickup-stores { gap: 13px 20px; }
@@ -166,6 +196,11 @@
   .electric-mobile-cta { display: block; position: fixed; z-index: 40; bottom: 0; left: 0; right: 0; padding: 10px 18px calc(10px + env(safe-area-inset-bottom)); background: #080d2ff5; border-top: 1px solid #ffffff30; }
   .electric-mobile-cta .electric-button { width: 100%; min-height: 49px; padding-block: 12px; box-shadow: none; }
   body:has(.electrical-page) footer { padding-bottom: 120px; }
+}
+@media (max-width: 430px) {
+  .electric-hero-actions { grid-template-columns: 1fr; }
+  .electric-hero-deadlines > div { gap: 6px; padding: 9px 7px; }
+  .electric-hero-deadlines svg { width: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .electric-button, .electric-product-card { transition: none; }
