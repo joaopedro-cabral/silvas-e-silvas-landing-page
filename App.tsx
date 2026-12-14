@@ -8,17 +8,14 @@ import { HowItWorks } from './components/HowItWorks';
 import { Testimonials } from './components/Testimonials';
 import { ContactForm } from './components/ContactForm';
 import { Footer } from './components/Footer';
-import { ElectricalProducts } from './pages/ElectricalProducts';
+import { FloatingCTA } from './components/FloatingCTA';
 
 const App: React.FC = () => {
-  const isElectricalPage = /^\/produtos-eletricos(?:\/index\.html)?\/?$/.test(window.location.pathname);
-
   return (
     <div className="font-sans antialiased text-brand-black bg-transparent min-h-screen flex flex-col">
-      <Header isElectricalPage={isElectricalPage} />
+      <Header />
       
-      <main id="conteudo" className="flex-grow">
-        {isElectricalPage ? <ElectricalProducts /> : <>
+      <main className="flex-grow">
         <Hero />
         <Brands />
         <Categories />
@@ -26,10 +23,10 @@ const App: React.FC = () => {
         <HowItWorks />
         <Testimonials />
         <ContactForm />
-        </>}
       </main>
 
       <Footer />
+      {/*<FloatingCTA />*/}
     </div>
   );
 };
