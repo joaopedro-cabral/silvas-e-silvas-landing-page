@@ -8,6 +8,8 @@ on:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    env:
+      SITE_URL: https://silvasesilvas.com.br
 
     steps:
       - name: 🚚 Pegando o código
@@ -35,6 +37,26 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./dist/
-          server-dir: /public_html/
+          # A conta FTP já abre na raiz pública deste domínio.
+          server-dir: ./
+          state-name: .silvas-e-silvas-ftp-state.json
           # Não executar a limpeza completa do diretório de destino.
           dangerous-clean-slate: false
+
+      - name: Verificando o site publicado
+        shell: bash
+        run: |
+          entry=$(grep -oE 'src="/assets/[^" ]+\.js"' dist/index.html)
+          entry_url=${entry#src=\"}
+          entry_url=${entry_url%\"}
+          html=$(curl --fail --silent --show-error --location --max-time 20 "$SITE_URL/?deploy=$GITHUB_SHA")
+          if [[ "$html" != *"$entry"* || "$html" == *'src="/index.tsx"'* ]]; then
+            echo 'O domínio não está servindo o HTML do build publicado.' >&2
+            exit 1
+          fi
+
+          content_type=$(curl --fail --silent --show-error --location --max-time 20 --output /dev/null --write-out '%{content_type}' "$SITE_URL$entry_url")
+          case "$content_type" in
+            *javascript*|*ecmascript*) ;;
+            *) echo "O módulo publicado tem um tipo inválido: $content_type" >&2; exit 1 ;;
+          esac
